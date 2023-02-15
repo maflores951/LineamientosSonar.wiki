@@ -67,6 +67,7 @@ Para ramas de corta duración, el nuevo código consta de todos aquellos archivo
 2. Se debe de seleccionar la opción "GitHub".
 
 ![Picture1](https://user-images.githubusercontent.com/88684067/218904931-3faa3bc2-0640-4eae-afe0-f534453e58c1.jpg)
+
 3. Ingresar con la cuenta institucional registrada en GitHub.
 4. Con la sesión iniciada en la página de SonarCloud se debe de ingresar en el siguiente repositorio [TI del Tecnológico de Monterrey](https://sonarcloud.io/organizations/ti-tecnologico-de-monterrey-oficial/projects) para poder buscar el proyecto que se quiere analizar. (En caso de que el proyecto no esté registrado, se debe de solicitar el alta del repositorio al equipo de arquitectura)
 5. Solicitar el Token del repositorio en SonarCloud para poder agregarlo en el flujo de trabajo de GitHub que se trabaja más adelante.
