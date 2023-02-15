@@ -59,3 +59,16 @@ La distinción entre código nuevo y código general es una parte clave de la me
 La nueva definición de código para todas las ramas de larga duración, incluida la rama principal, es la nueva definición de código a nivel de proyecto.
 Para ramas de corta duración, el nuevo código consta de todos aquellos archivos que se han modificado o agregado en relación con la rama de destino. Los archivos modificados se determinan comparando las sumas de verificación entre la  sonar.branch.target rama y la rama de corta duración que se analizará.
 
+# Implementar SonarCloud
+
+1. Se debe de tener una cuenta de SonarCloud. Para poder crear una cuenta se debe ingresar en el siguiente enlace [nueva cuenta SonarCloud](https://www.sonarsource.com/products/sonarcloud/signup/)
+2. Se debe de seleccionar la opción "GitHub".
+![Picture1](https://user-images.githubusercontent.com/88684067/218904931-3faa3bc2-0640-4eae-afe0-f534453e58c1.jpg)
+3. Ingresar con la cuenta institucional registrada en GitHub.
+4. Con la sesión iniciada en la página de SonarCloud se debe de ingresar en el siguiente repositorio [TI del Tecnológico de Monterrey](https://sonarcloud.io/organizations/ti-tecnologico-de-monterrey-oficial/projects) para poder buscar el proyecto que se quiere analizar. (En caso de que el proyecto no esté registrado, se debe de solicitar el alta del repositorio al equipo de arquitectura)
+
+
+
+
+
+
