@@ -107,7 +107,7 @@ Una vez creada la cuenta y con el repositorio registrado en SonarCloud, se debe 
 
 ![image](https://user-images.githubusercontent.com/88684067/218906697-227862bb-fc26-4662-bdef-2383c30f4e25.png)
 
-8. Se genera el token,** debe de guardarse de forma segura ya que no se puede volver a consultar**.
+8. Se genera el token, **debe de guardarse de forma segura ya que no se puede volver a consultar**.
 
 ![image](https://user-images.githubusercontent.com/88684067/218906777-2b3390bb-846b-4411-b163-1e9acd60b13a.png)
 
